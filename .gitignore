@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Lab data (hashes and logs)
+labs/lab01/data/
